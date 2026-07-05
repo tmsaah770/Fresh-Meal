@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Meal - The World's Best Shopping Website</title>
+    <link rel="icon" href="./imags/icons8-javascript-48.png">
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/css/all.min.css">
+ <link rel="stylesheet" href="./slick-1.8.1/slick/slick.css">
+ <link rel="stylesheet" href="./slick-1.8.1/slick/slick-theme.css">
+</head>
+<body>
+
+    <div id="loading-overlay">
+        <div class="load-box">
+
+            <div class="loading-spinner"> </div>
+         
+              <p>Loading....</p> 
+    </div>
+    </div>
+  
+
+        <!-- start nav -->
+        
+        <div class="par">
+            
+            <nav>
+                <div class="icon">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <div class="item">
+                <div><i class="fa-solid fa-user"></i> <span>login</span></div>
+                <div><i class="fa-solid fa-pen-to-square"></i> <span>Regester Now</span></div>
+                <div><i class="fa-solid fa-cart-shopping"></i>
+                    
+                    <span> </span>
+                        <div class="car">
+                            <div id="bold"><strong>Cart Items</strong></div>
+                            <i class="fa-regular fa-circle-xmark"></i>     
+                            <div class="grandPapa">
+                            
+                            
+                            </div>
+                            <div id="pprice">
+                                <p>totale</p>
+                                <b class="toto">0$</b>
+                            </div>
+                            
+                </div>
+            </div>
+        </div>
+        <i class="fa-solid fa-bars " id="ggg"></i>
+            
+    </nav>
+    <div class="iteem">
+        
+        <div class="downnav">
+            <div class="ph">
+                <div class="ic">
+                    
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="data">
+                    <span>Call Us : (+20) 01095021098</span>
+                    <span>E-mail : mahmoudabotaleb@gmail.com</span>
+                </div>
+            </div>
+            <div class="logo">
+                <img src="./imags/logo.svg" alt="">
+            </div>
+            <div class="info">
+                <div class="fo">
+                    
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+                <div class="in">
+                    
+                    <span>Working Hours:</span>
+                    <span>Sun - Wen ( 3.00pm - 6.00pm ) </span>
+                </div>
+            </div>
+        </div>
+            <ul>
+                <li><a href="./index.html" class="main">Home</a></li>
+                <li><a href="#about">about us</a></li>
+                <li><a href="#services">our services</a></li>
+                <li><a href="./product.html">products</a></li>
+                <li><a href="#blogs">blogs</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+            
+            
+        </div>
+        
+    </div>
+    <!-- end nav -->
+    <!-- start header -->
+    <section class="header">
+        <div class="dat">
+            <h4>Welcome To: <span><img src="./imags/logo-2.svg" alt=""></span></h4>
+            <h1>The World Best <span>Shopping</span>Website</h1>
+                <p>We Have aLL products You need in Just One Website ... Take a look !</p>
+                <div class="button">
+                    <button class="btn btnn">Read More</button>
+                    <button class="btn btnm">Shop Now</button>
+                </div>
+            </div>
+            <div class="imag">
+                <img src="./imags/straw.png" alt="">
+            </div>
+        </section>
+        <!-- end header -->
+    <section class="sli">
+        <b class="sec-title"> Top product</b>
+        <button class="slider-icons prev"><img src="./icons/pre.svg" alt=""></button>
+        <button class="slider-icons next"> <img src="./icons/next.svg" alt=""></button>
+        <div class="container">
+                <div class="card">
+                    <div class="card-img">
+                        <img src="imags/plate-2.png" alt="">
+                    </div>
+                    <div class="card-info">
+    
+                        <b>Russian Salad</b>
+                        <div class="card-star">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <p>$15.00 <del> $40.00 </del> </p>
+                            <div class="AddToCart" onclick="AddToCart(12)">
+                                
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                <span>Add-To-Cart</span>
+                            </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">
+                        <img src="imags/plate-3.png" alt="">
+                    </div>
+                    <div class="card-info">
+    
+                        <b>cottage-pie</b>
+                        <div class="card-star">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                        </div>
+                        <p>$15.00 <del> $30.00 </del> </p>
+                        <div class="AddToCart" onclick="AddToCart(13)">
+                            
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span>Add-To-Cart</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">
+                        <img src="imags/plate-2.png" alt="">
+                    </div>
+                    <div class="card-info">
+                        
+                        <b>Summer Salad</b>
+                        <div class="card-star">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <p>$15.00 <del> $60.00 </del> </p>
+                        <div class="AddToCart" onclick="AddToCart(7)">
+                            
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span>Add-To-Cart</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">
+                        <img src="imags/plate-2.png" alt="">
+                    </div>
+                    <div class="card-info">
+                        
+                        <b>cottage-pie</b>
+                        <div class="card-star">
+                            <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <p>$15.00 <del> $80.00 </del> </p>
+                            <div class="AddToCart" onclick="AddToCart(13)">
+                                
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                <span>Add-To-Cart</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">
+                        
+                        <img src="imags/plate-3.png" alt="">
+                    </div>
+                    <div class="card-info">
+    
+                        <b>Greek Salad</b>
+                        <div class="card-star">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <p>$15.00 <del> $40.00 </del> </p>
+                        <div class="AddToCart" onclick="AddToCart(9)">
+                            
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span>Add-To-Cart</span>
+                        </div>
+                    </div>
+                </div>
+    
+            
+            
+                
+                
+            </div>
+        <button class="btn-1" onclick="location.href='./product.html'">View More</button>
+    </section>
+    <!-- start about -->
+    <section class="about" id="about">
+        
+        <h1 class="sec-title">About Fresh Meal</h1>
+        <div class="dataa">
+            <div class="imgg">
+                <img src="./imags/yogurt.png" alt="">
+            </div>
+            <div class="infoo">
+                <b>Fresh Meal Is a Long Establishedfact That a Reader Will Be Distracted</b>
+                <p>Countray To Popular Belief . Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet dolor, quis aspernatur provident non exercitationem! Est a architecto voluptatum rerum, repellat expedita asperiores numquam, beatae deleniti amet nesciunt laudantium assumenda!</p>
+                <button class="btn">Read More</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- end about -->
+    
+    <!-- start three-divs -->
+    <div class="three-divs" id="services">
+        <strong class="sec-title">Our Services</strong>
+        <div class="big-one">
+            
+            <div class="first-o">
+                <img src="icons/transport.svg" alt="">
+                <b>Free Home Delivery</b>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure natus omnis expedita.</p>
+                <button>Read More</button>
+            </div>
+            <div class="first-o activ">
+                <img src="icons/bag.svg" alt="">
+                <b>Free Home Delivery</b>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure natus omnis expedita.</p>
+                <button>Read More</button>
+            </div>
+            <div class="first-o">
+                <img src="icons/usd.svg" alt="">
+                <b>Free Home Delivery</b>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure natus omnis expedita.</p>
+                <button>Read More</button>
+            </div>
+        </div>
+
+    </div>
+    <!-- end three-divs -->
+    <!--start Big Deals   -->
+    <div class="Big-deals">
+        <div class="bac-color">
+            <strong class="sec-title">Big Deals Of The Week</strong>
+            <div class="uup">
+                <div>
+                    <span id="days">00</span>
+                    <span>Days</span>
+                </div>
+                <div>
+                    <span id="hours">00</span>
+                    <span>Hours</span>
+                </div>
+                <div>
+                    <span id="minutes">00</span>
+                    <span>Minutes</span>
+                </div>
+                <div>
+                    <span id="seconds">00</span>
+                    <span>Seconds</span>
+                </div>
+            </div>
+         
+
+        </div>
+    </div>
+
+    <div class="to-top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+    <!--end Big Deals   -->
+    <!-- start latset News -->
+     <div class="LastestNews" id="blogs">
+         <div class="logoo">
+        <b class="sec-title">Lastest News From Blog</b>
+
+    </div>
+    <div class="meall">
+        <div class="cokies">
+            <div>
+                    <img src="imags/donut.jpg" alt="">
+                </div>
+                <div class="det">
+                    <div class="unNOwn">
+                        <span>(March 5, 2004)</span>
+                        <span>(Posted By Mahmoud Abo Taleb)</span>
+                        <span>(18 Commentns)</span>
+                        
+                    </div>
+                    <h2>A cookie cake is a dessert that consists of a large cookie...</h2>
+                    <p>Its A long Established fact That a Reader Will Be Distracked By The Readable Content Of The Page When Looking at its Layout , I Wish U Engoy Reading Nothing
+
+                    </p>
+                </div>
+                
+            </div>
+            <div class="cokies">
+                <div>
+                    <img src="imags/coffee.jpg" alt="">
+                </div>
+                <div class="det">
+                    <div class="unNOwn">
+                        <span>(March 5, 2004)</span>
+                        <span>(Posted By Mahmoud Abo Taleb)</span>
+                        <span>(14 Commentns)</span>
+                        
+                    </div>
+                    <h2>Coffee is a beverage prepared from roasted coffee beans...</h2>
+                    <p>Its A long Established fact That a Reader Will Be Distracked By The Readable Content Of The Page When Looking at its Layout , I Wish U Engoy Reading Nothing
+                        
+                    </p>
+                    
+                </div>
+                
+            </div>
+            
+        </div>
+        <button class="btn-1" >View More</button>
+        
+    </div>
+    <!-- end latset News -->
+    
+    <!-- start yellowDiv -->
+    <div class="yellow">
+        <div class="bb">
+            <div class="imo"><img src="imags/rasberry.png" alt=""></div>
+            <div class="yelright">
+                <h3>Subscribe To Your NewsLetter</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione animi ad aliquid voluptas consequuntur dolore!</p>
+                <div>
+
+                    <input type="email" id="subscribe-email" placeholder="Enter Your E-mail">
+                    <button id="subscribe-btn">Subscribe</button>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    <!-- end yellowDiv -->
+    <!-- start Contact US -->
+    <div class="ContactUs" id="contact">
+        <strong class="sec-title">Contact Us </strong>
+        <div>
+            <div class="us">
+                
+                <img src="icons/phone-2.svg" alt="">
+                <div class="cc">
+                    <span>Call Us :</span>
+                    <span>(020)01095021098</span>
+                </div>
+                
+        </div>
+        <div class="us">
+            
+                <img src="icons/email.svg" alt="">
+                <div class="cc">
+                    <span>E-mail :</span>
+                    <span>mahmoudabotaleb@gmail.com</span>
+                </div>
+                
+            </div>
+            <div class="us">
+                
+                <img src="icons/clock-2.svg" alt="">
+                <div class="cc">
+                    <span>Working Hours :</span>
+                    <span>Full Time</span>
+                </div>
+                
+            </div>
+        </div>
+        
+        
+    </div>
+    <!-- end Contact US -->
+    <!-- start footer -->
+    
+    <footer> 
+        <div class="container1">
+            <div class="box">
+                <h3>About us</h3>
+                <p>It was popularised in the 1960 with the release of Latest sheets containing Lorem Ipsum passage.</p>
+                <button class="btn btn-primary">Read More</button>
+            </div>
+            <div class="box">
+                <h3 class="bs">Quick Links</h3>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="#about">About us</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="./product.html">Products</a></li>
+                    <li><a href="#blogs">Blogs</a></li>
+                    <li><a href="#contact">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3 class="bs">Follow Us</h3>
+                <div>
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <img src="./icons/facebook.svg" alt="">
+                                <span>Facebook</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="">
+                                <img src="./icons/twitter.svg" alt="">
+                                <span>Twitter</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="./icons/google.svg" alt="">
+                                <span>Google +</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="./icons/instagram.svg" alt="">
+                                <span>Instagram</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="box instagram-api">
+                <h3 class="bs">Gallery</h3>
+                <div>
+                    <img src="imags/food-table.jpg" alt="">
+                    <img src="imags/plate-2.png" alt="">
+                    <img src="imags/plate-2.png" alt="">
+                    <img src="imags/plate-3.png" alt="">
+                    <img src="imags/donut-transparent.png" alt="">
+                    <img src="imags/cupcake.png" alt="">
+                </div>
+            
+            </div>
+        </div>
+    </footer>
+    
+    <div class="copyrigh">
+        <div>
+            Copyright © <span>2025</span> .All rights reserved by <a href='#'>Mahmoud Abo Taleb</a>.
+        </div>
+    </div>
+    
+    
+    <!-- end footer -->
+    
+    
+
+    
+
+
+    
+
+    
+    <script src="./main/jquery.js"></script>
+    <script src="./slick-1.8.1/slick/slick.min.js"></script>
+    <script src="./main/main.js"></script>
+    
+    
+</body>
+</html>
